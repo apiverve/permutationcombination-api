@@ -60,6 +60,8 @@ class PermutationcombinationData {
   num? r;
   num? permutation;
   num? combination;
+  String? permutationExact;
+  String? combinationExact;
   PermutationcombinationDataFormulas? formulas;
 
   PermutationcombinationData({
@@ -67,6 +69,8 @@ class PermutationcombinationData {
     this.r,
     this.permutation,
     this.combination,
+    this.permutationExact,
+    this.combinationExact,
     this.formulas,
   });
 
@@ -75,6 +79,8 @@ class PermutationcombinationData {
       r: json['r'],
       permutation: json['permutation'],
       combination: json['combination'],
+      permutationExact: json['permutationExact'],
+      combinationExact: json['combinationExact'],
       formulas: json['formulas'] != null ? PermutationcombinationDataFormulas.fromJson(json['formulas']) : null,
     );
 }

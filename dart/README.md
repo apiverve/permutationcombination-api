@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_permutationcombination: ^1.2.7
+  apiverve_permutationcombination: ^1.2.8
 ```
 
 Then run:
@@ -57,6 +57,8 @@ void main() async {
     "r": 3,
     "permutation": 720,
     "combination": 120,
+    "permutationExact": "720",
+    "combinationExact": "120",
     "formulas": {
       "permutation": "P(n,r) = n! / (n-r)!",
       "combination": "C(n,r) = n! / (r! × (n-r)!)"

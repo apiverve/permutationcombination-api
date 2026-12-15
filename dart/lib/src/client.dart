@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/permutationcombination?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [n] (required) - Total number of items [min: 0, max: 170]
-/// * [r] (required) - Number of items to choose (must be <= n) [min: 0, max: 170]
+/// * [n] (required) - Total number of items, up to 1,000,000 [min: 0, max: 1000000]
+/// * [r] (required) - Number of items to choose (must be <= n), up to 1,000 [min: 0, max: 1000]
 class PermutationcombinationClient {
   final String apiKey;
   final String baseUrl;
@@ -58,8 +58,8 @@ class PermutationcombinationClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'n': ValidationRule(type: 'integer', required: true, min: 0, max: 170),
-    'r': ValidationRule(type: 'integer', required: true, min: 0, max: 170),
+    'n': ValidationRule(type: 'integer', required: true, min: 0, max: 1000000),
+    'r': ValidationRule(type: 'integer', required: true, min: 0, max: 1000),
   };
 
   PermutationcombinationClient(this.apiKey, {
