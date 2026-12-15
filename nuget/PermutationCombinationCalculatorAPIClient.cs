@@ -67,8 +67,8 @@ namespace APIVerve.API.PermutationCombinationCalculator
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "n", new ValidationRule { Type = "integer", Required = true, Min = 0, Max = 170 } },
-            { "r", new ValidationRule { Type = "integer", Required = true, Min = 0, Max = 170 } }
+            { "n", new ValidationRule { Type = "integer", Required = true, Min = 0, Max = 1000000 } },
+            { "r", new ValidationRule { Type = "integer", Required = true, Min = 0, Max = 1000 } }
         };
 
         /// <summary>Format validation patterns</summary>

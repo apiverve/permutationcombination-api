@@ -44,6 +44,12 @@ namespace APIVerve.API.PermutationCombinationCalculator
         [JsonProperty("combination")]
         public long? Combination { get; set; }
 
+        [JsonProperty("permutationExact")]
+        public long? PermutationExact { get; set; }
+
+        [JsonProperty("combinationExact")]
+        public long? CombinationExact { get; set; }
+
         [JsonProperty("formulas")]
         public Formulas Formulas { get; set; }
     }

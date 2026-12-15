@@ -11,13 +11,13 @@ namespace APIVerve.API.PermutationCombinationCalculator
     public class PermutationCombinationCalculatorQueryOptions
     {
         /// <summary>
-        /// Total number of items
+        /// Total number of items, up to 1,000,000
         /// </summary>
         [JsonProperty("n")]
         public int N { get; set; }
 
         /// <summary>
-        /// Number of items to choose (must be <= n)
+        /// Number of items to choose (must be <= n), up to 1,000
         /// </summary>
         [JsonProperty("r")]
         public int R { get; set; }
