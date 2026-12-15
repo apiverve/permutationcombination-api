@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'n' => { type: 'integer', required: true, min: 0, max: 170 }, 'r' => { type: 'integer', required: true, min: 0, max: 170 } }
+      VALIDATION_RULES = { 'n' => { type: 'integer', required: true, min: 0, max: 1000000 }, 'r' => { type: 'integer', required: true, min: 0, max: 1000 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
