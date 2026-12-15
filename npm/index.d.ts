@@ -25,11 +25,13 @@ declare module '@apiverve/permutationcombination' {
 
 
   interface PermutationCombinationCalculatorData {
-      n:           number | null;
-      r:           number | null;
-      permutation: number | null;
-      combination: number | null;
-      formulas:    Formulas;
+      n:                number | null;
+      r:                number | null;
+      permutation:      number | null;
+      combination:      number | null;
+      permutationExact: null | string;
+      combinationExact: null | string;
+      formulas:         Formulas;
   }
   
   interface Formulas {

@@ -126,6 +126,8 @@ async function makeRequest() {
     "r": 3,
     "permutation": 720,
     "combination": 120,
+    "permutationExact": "720",
+    "combinationExact": "120",
     "formulas": {
       "permutation": "P(n,r) = n! / (n-r)!",
       "combination": "C(n,r) = n! / (r! × (n-r)!)"
