@@ -34,8 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'n' => ['type' => 'integer', 'required' => true, 'min' => 0, 'max' => 170],
-        'r' => ['type' => 'integer', 'required' => true, 'min' => 0, 'max' => 170]
+        'n' => ['type' => 'integer', 'required' => true, 'min' => 0, 'max' => 1000000],
+        'r' => ['type' => 'integer', 'required' => true, 'min' => 0, 'max' => 1000]
     ];
 
     /**
